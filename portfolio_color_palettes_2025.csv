@@ -1,0 +1,21 @@
+Palette_Name,Color_Name,Hex_Code,Usage
+Dark & Tech,Dark Background,#1f2023,Primary background
+Dark & Tech,Light Text,#efefef,Main text
+Dark & Tech,Blue Accent,#0071e3,CTA buttons
+Dark & Tech,Orange Accent,#ff6b35,Highlights
+Neon & Electric,Black,#0a0a0a,Background
+Neon & Electric,Electric Green,#00ff88,Success states
+Neon & Electric,Electric Pink,#ff0080,Errors/alerts
+Neon & Electric,Cyan,#00d4ff,Links
+Mocha & Warm,Mocha,#a67c5a,Primary brand
+Mocha & Warm,Cream,#f7e8d3,Backgrounds
+Mocha & Warm,Clay,#c99383,Secondary
+Mocha & Warm,Wood,#b17a50,Text on dark
+Professional Blue,True Blue,#137dc5,Primary brand
+Professional Blue,Midnight,#112d4e,Dark sections
+Professional Blue,Aquamarine,#00cfc8,Accents
+Professional Blue,White,#ffffff,Text/background
+Bold Accents,Red,#bf1922,Errors/urgent
+Bold Accents,Yellow,#facf39,Warnings
+Bold Accents,Black,#000000,Text
+Bold Accents,White,#ffffff,Background
